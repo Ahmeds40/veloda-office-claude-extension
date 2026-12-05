@@ -1,0 +1,73 @@
+{
+  "manifest_version": "0.3",
+  "name": "veloda-office",
+  "display_name": "Veloda Office — فيلودا أوفيس",
+  "version": "1.0.3",
+  "description": "Let Claude read and edit the document open in Veloda Office (Arabic-first word processor).",
+  "long_description": "Ask Claude to review, correct, summarise or write in the document open in Veloda Office. Claude reads the document, inserts text, or finds and replaces. Veloda Office asks you before the first change to each document, and every change can be undone with Ctrl+Z. Turn the link on in Veloda Office: Review tab > Claude app. The extension runs on your PC only: it talks to Veloda Office through a local channel protected by a random secret, makes no internet connections and collects no data.",
+  "author": {
+    "name": "Veloda",
+    "email": "support@velodaapp.com",
+    "url": "https://github.com/Ahmeds40"
+  },
+  "homepage": "https://velodaapp.com",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "list_documents",
+      "description": "List the documents open in Veloda Office"
+    },
+    {
+      "name": "get_document",
+      "description": "Read the open document"
+    },
+    {
+      "name": "get_selection",
+      "description": "Read the selected text"
+    },
+    {
+      "name": "insert_text",
+      "description": "Insert text (simple Markdown) into the document"
+    },
+    {
+      "name": "replace_text",
+      "description": "Find and replace text in the document"
+    },
+    {
+      "name": "new_document",
+      "description": "Start a new document from text"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "win32"
+    ]
+  },
+  "license": "MIT",
+  "privacy_policies": [
+    "https://velodaapp.com/legal/veloda-office-claude-privacy"
+  ],
+  "support": "https://velodaapp.com/#support",
+  "keywords": [
+    "arabic",
+    "word processor",
+    "documents",
+    "docx",
+    "office",
+    "writing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ahmeds40/veloda-office-claude-extension"
+  }
+}
